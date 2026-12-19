@@ -151,12 +151,14 @@ if not table.find(whitelist, player.Name) then
     loadstring(game:HttpGet("https://raw.githubusercontent.com/screengui/bytehub/refs/heads/main/Byte%20Hub/BSAdminHelper",true))()  
 end
 
+--[[
 _G.ArmorAntiLag = game.Players.LocalPlayer.PlayerGui.HUDGui.Inventory.Mirror.VPFrame[""].ChildAdded:Connect(function(child)
     if child:IsA("UnionOperation") then
         task.wait()
         child:Destroy()
     end
 end)
+]]--
   
 local function getPlayerNames()
 	local t = {}
